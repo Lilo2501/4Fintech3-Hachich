@@ -26,7 +26,6 @@ services:
   frontend:
     build: ./frontend
     image: hachichkhelil-4fintech3-gestionprojets-frontend
-    image: hachichkhelil-4fintech3-gestionprojets-frontend
     ports: ["4200:80"]
     depends_on: [backend]
     networks: [app-net]
